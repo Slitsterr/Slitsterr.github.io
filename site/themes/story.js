@@ -33,8 +33,8 @@ window.THEMES.story = {
       '<section class="intro">' + h.avatar("avatar") +
       "<h1>Hi, I'm " + e(h.first) + ". <em>" + e(d.tagline || d.headline) + "</em></h1>" +
       "<p>" + e(d.about) + "</p>" + (chips ? '<div class="chips">' + chips + "</div>" : "") + "</section>" +
-      "<section><h2>How I got <em>here</em></h2><ol class=\"timeline\">" + timeline + "</ol></section>" +
       "<section><h2>Things I've <em>built</em></h2><div class=\"bento\">" + cards + "</div></section>" +
+      "<section><h2>How I got <em>here</em></h2><ol class=\"timeline\">" + timeline + "</ol></section>" +
       "<section><h2>My <em>toolbox</em></h2><div class=\"toolbox\">" + tools + "</div></section>" +
       '<section class="contact"><h2>Say <em>hola</em></h2><div class="row">' +
       (d.email ? '<a href="mailto:' + e(d.email) + '">' + e(d.email) + "</a>" : "") + links +

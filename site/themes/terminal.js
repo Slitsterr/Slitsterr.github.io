@@ -42,8 +42,8 @@ window.THEMES.terminal = {
       (d.status ? '<div class="status"><b>●</b> ' + e(d.status) + "</div>" : "") +
       "</aside><main>" +
       '<section id="about" class="about"><h2>about/</h2><p class="headline">' + e(d.headline) + "</p><p>" + e(d.about) + "</p></section>" +
-      '<section id="experience"><h2>experience/</h2>' + jobs + "</section>" +
       '<section id="projects"><h2>projects/</h2><div class="projects">' + projects + "</div></section>" +
+      '<section id="experience"><h2>experience/</h2>' + jobs + "</section>" +
       '<section id="skills"><h2>skills/</h2><dl class="skills">' + skills + "</dl></section>" +
       "<footer>© " + new Date().getFullYear() + " " + e(d.name) + " · " + e(d.location) + "</footer>" +
       "</main></div>";
