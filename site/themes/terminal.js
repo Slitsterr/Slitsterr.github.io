@@ -36,7 +36,7 @@ window.THEMES.terminal = {
       h.avatar("t-photo") +
       "<h1>" + e(d.name) + '<span class="cursor" aria-hidden="true"></span></h1>' +
       '<p class="role">' + e(d.school) + "</p>" +
-      '<ul class="side-nav"><li><a href="#about">about</a></li><li><a href="#experience">experience</a></li><li><a href="#projects">projects</a></li><li><a href="#skills">skills</a></li></ul>' +
+      '<ul class="side-nav"><li><a href="#about">about</a></li><li><a href="#projects">projects</a></li><li><a href="#experience">experience</a></li><li><a href="#skills">skills</a></li></ul>' +
       '<div class="links">' + (d.email ? '<a href="mailto:' + e(d.email) + '">' + e(d.email) + "</a>" : "") + links +
       (d.resume ? '<a href="' + h.url(d.resume) + '">resume.pdf</a>' : "") + "</div>" +
       (d.status ? '<div class="status"><b>●</b> ' + e(d.status) + "</div>" : "") +
