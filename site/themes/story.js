@@ -12,8 +12,14 @@ window.THEMES.story = {
     var cards = h.list(d.projects).map(function (p, i) {
       var name = p.url ? '<a href="' + h.url(p.url) + '"' + h.ext(p.url) + ">" + e(p.name) + "</a>" : e(p.name);
       var wide = i === 0 && d.projects.length % 2 === 1 ? " wide" : "";
+      var images = h.list(p.images).filter(function (src) { return typeof src === "string" && src.trim(); });
+      var imageMarkup = images.length
+        ? '<div class="project-images">' + images.map(function (src, imageIndex) {
+          return '<img src="' + h.url(src) + '" alt="' + e(p.name + " image " + (imageIndex + 1)) + '" loading="lazy">';
+        }).join("") + "</div>"
+        : "";
       return '<article class="card c' + ((i % 3) + 1) + wide + '"><span class="kind">' + e(p.when) +
-        (h.list(p.stack).length ? " · " + e(p.stack.join(", ")) : "") + "</span><h3>" + name + "</h3><p>" + e(p.summary) + "</p>" +
+        (h.list(p.stack).length ? " · " + e(p.stack.join(", ")) : "") + "</span>" + imageMarkup + "<h3>" + name + "</h3><p>" + e(p.summary) + "</p>" +
         (p.result ? '<span class="result">' + e(p.result) + "</span>" : "") + "</article>";
     }).join("");
     var tools = h.list(d.skills).map(function (s) {

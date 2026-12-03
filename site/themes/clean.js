@@ -7,8 +7,14 @@ window.THEMES.clean = {
     var projects = h.list(d.projects).map(function (p, i) {
       var tag = p.url ? "a" : "div";
       var href = p.url ? ' href="' + h.url(p.url) + '"' + h.ext(p.url) : "";
+      var images = h.list(p.images).filter(function (src) { return typeof src === "string" && src.trim(); });
+      var preview = images.length
+        ? '<div class="project-images">' + images.map(function (src, imageIndex) {
+          return '<img src="' + h.url(src) + '" alt="' + e(p.name + " image " + (imageIndex + 1)) + '" loading="lazy">';
+        }).join("") + "</div>"
+        : '<div class="screen s' + ((i % 4) + 1) + '">' + e(p.name) + "</div>";
       return "<" + tag + ' class="proj"' + href + '><div class="shot"><div class="dots"><b></b><b></b><b></b></div>' +
-        '<div class="screen s' + ((i % 4) + 1) + '">' + e(p.name) + "</div></div>" +
+        preview + "</div>" +
         "<h3>" + e(p.name) + " <small>" + e(h.list(p.stack).slice(0, 2).join(" · ")) + "</small></h3>" +
         "<p>" + e(p.summary) + (p.result ? " " + e(p.result) + "." : "") + "</p></" + tag + ">";
     }).join("");

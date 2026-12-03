@@ -16,9 +16,15 @@ window.THEMES.terminal = {
     }).join("");
     var projects = h.list(d.projects).map(function (p) {
       var title = p.url ? '<a href="' + h.url(p.url) + '"' + h.ext(p.url) + ">" + e(p.name) + "</a>" : e(p.name);
+      var images = h.list(p.images).filter(function (src) { return typeof src === "string" && src.trim(); });
+      var imageMarkup = images.length
+        ? '<div class="project-images">' + images.map(function (src, i) {
+          return '<img src="' + h.url(src) + '" alt="' + e(p.name + " image " + (i + 1)) + '" loading="lazy">';
+        }).join("") + "</div>"
+        : "";
       return '<article class="proj"><div class="top"><span>' + e(String(p.when || "").toLowerCase()) + "</span><span>" +
         e(h.list(p.stack).join(" · ").toLowerCase()) + "</span></div><h3>" + title + "</h3><p>" + e(p.summary) + "</p>" +
-        (p.result ? '<div class="metric">' + e(p.result) + "</div>" : "") + "</article>";
+        imageMarkup + (p.result ? '<div class="metric">' + e(p.result) + "</div>" : "") + "</article>";
     }).join("");
     var skills = h.list(d.skills).map(function (s) {
       return "<dt>" + e(String(s.group).toLowerCase()) + "</dt><dd>" + e(h.list(s.items).join(", ")) + "</dd>";

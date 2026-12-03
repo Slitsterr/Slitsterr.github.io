@@ -52,6 +52,8 @@ a.proj:hover .shot { transform: translateY(-3px); border-color: var(--accent); }
 .dots { display: flex; gap: 5px; }
 .dots b { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
 .screen { flex: 1; border-radius: 8px; display: grid; place-items: center; text-align: center; padding: 12px; color: #fff; font-weight: 600; font-size: 22px; letter-spacing: -0.5px; }
+.shot .project-images { flex: 1; min-height: 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr)); }
+.shot .project-images img { min-height: 0; height: 100%; max-height: 100%; object-fit: cover; border: 0; border-radius: 8px; background: var(--surface); }
 .s1 { background: linear-gradient(140deg, #F4A259, #E4572E); }
 .s2 { background: linear-gradient(140deg, #4C6FD8, #2B4E9C); }
 .s3 { background: linear-gradient(140deg, #3FB68B, #1E7A5E); }

@@ -81,11 +81,14 @@ window.PORTFOLIO = {
     },
   ],
  
-  /* ---------- PROJECTS ---------- */
+  /* ---------- PROJECTS ----------
+     To add project photos, upload them into images/ and list their paths
+     below, for example: images: ["images/robot.jpg", "images/robot-demo.png"] */
   projects: [
     {
       name: "Autonomous Pathing",
       when: "DCHS Robotics",
+      images: [IMG_3063.pdf],
       stack: ["Java", "Odometry", "Bezier curves"],
       summary: "A motion-planning and path-following system that uses pose estimation, Bezier-curve trajectories, and closed-loop feedback to drive a robot along predefined paths.",
       result: "Uses three odometry pods for pose estimation and real-time trajectory correction.",
@@ -94,6 +97,7 @@ window.PORTFOLIO = {
     {
       name: "Synchronous Buck Converter",
       when: "UT Austin ECE 402 Lab",
+      images: [IMG_3016.pdf],
       stack: ["PCB Assembly", "Soldering", "Oscilloscope", "LTspice"],
       summary: "Assembled and soldered a DC-DC buck converter with a MOSFET gate driver, LC output filter, and op-amp current-sensing circuit.",
       result: "Measured switching waveforms at 50 and 100 kHz and calculated output current across several duty cycles and input voltages.",
@@ -102,6 +106,7 @@ window.PORTFOLIO = {
     {
       name: "LC-3 Keyboard Interrupts",
       when: "UT Austin ECE 406 · In Progress",
+      images: [],
       stack: ["LC-3 Assembly", "Interrupts", "Memory-mapped I/O"],
       summary: "Collaborating with a teammate to build an interrupt service routine that filters keystrokes through memory-mapped I/O and integrates with an LC-3 codon detection routine.",
       result: "In progress",
