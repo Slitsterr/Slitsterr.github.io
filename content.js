@@ -88,7 +88,7 @@ window.PORTFOLIO = {
     {
       name: "Autonomous Pathing",
       when: "DCHS Robotics",
-      images: ["images/IMG_3016.png"],
+      images: ["images/IMG_0668.png"],
       stack: ["Java", "Odometry", "Bezier curves"],
       summary: "A motion-planning and path-following system that uses pose estimation, Bezier-curve trajectories, and closed-loop feedback to drive a robot along predefined paths.",
       result: "Uses three odometry pods for pose estimation and real-time trajectory correction.",
@@ -97,7 +97,7 @@ window.PORTFOLIO = {
     {
       name: "Synchronous Buck Converter",
       when: "UT Austin ECE 402 Lab",
-      images: ["images/IMG_0668.png"],
+      images: ["images/IMG_3016.png"],
       stack: ["PCB Assembly", "Soldering", "Oscilloscope", "LTspice"],
       summary: "Assembled and soldered a DC-DC buck converter with a MOSFET gate driver, LC output filter, and op-amp current-sensing circuit.",
       result: "Measured switching waveforms at 50 and 100 kHz and calculated output current across several duty cycles and input voltages.",
