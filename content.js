@@ -18,13 +18,13 @@ window.PORTFOLIO = {
   name: "Juan Villa",
   initials: "JV",                       // shown if you don't add a photo
   photo: "",                            // optional: "images/headshot.jpg"
-  headline: "Electrical and Computer Engineer building cloud systems and developer tools.",
-  tagline: "I like building things people actually use.",   // used by the Story style
+  headline: "Electrical and Computer Engineering student interested in robotics and embedded systems.",
+  tagline: "I build systems that turn hardware, code, and measurements into working products.",   // used by the Story style
   school: "ECE at UT Austin, class of 2030",
   location: "Austin, TX",
   status: "Looking for Summer 2027 internships",             // leave "" to hide
 
-  about: "I've worked on AI evaluation at AWS, a browser-based compiler at a startup, and the platform my SHPE chapter runs on. Before all that, I built an online store for my family's candy business.",
+  about: "I'm an Electrical and Computer Engineering student at UT Austin with experience in robotics, PCB assembly, embedded programming, and competitive programming. I enjoy working across hardware and software to design, test, and improve systems.",
 
   /* ---------- CONTACT ---------- */
   email: "jcv.jjv@icloud.com",
@@ -40,28 +40,36 @@ window.PORTFOLIO = {
      business all count.                                           */
   experience: [
     {
-      role: "Captain",
-      org: "DCHS Robotics Team",
-      place: "", // TODO: city, ST for your high school
-      dates: "Aug 2022 – May 2026",
-      summary: "Led a 4-time state-qualifying team, designing, programming, testing, and improving competition robots with 100+ hours each of Java and CAD.",
-      tags: ["Java", "Onshape", "Tinkercad", "Leadership"],
+      role: "Member",
+      org: "Society of Hispanic Professional Engineers",
+      place: "UT Austin",
+      dates: "Aug 2026 – Present",
+      summary: "Active member of SHPE at UT Austin, participating in a professional community focused on engineering growth and leadership.",
+      tags: ["Professional development", "Community"],
     },
     {
       role: "Captain",
-      org: "DCHS Computer Science Team",
-      place: "", // TODO: same as above
+      org: "DCHS Robotics Team",
+      place: "Denver City, TX",
       dates: "Aug 2022 – May 2026",
-      summary: "Ran after-school practices and competition strategy, qualifying for regionals 3 times and state once while writing Java tools like scoreboards and graders.",
-      tags: ["Java", "Eclipse", "Competitive programming"],
+      summary: "Led projects for a 4-time state-qualifying robotics team, accumulating over 100 hours each in Java programming and CAD design for competitive robotic systems.",
+      tags: ["Java", "Onshape", "Tinkercad", "Leadership", "Robotics"],
+    },
+    {
+      role: "Team Member",
+      org: "DCHS Computer Science Team",
+      place: "Denver City, TX",
+      dates: "Aug 2022 – May 2026",
+      summary: "Led after-school programming practices and team strategy, qualifying for state once and regionals three times. Developed and debugged Java scoreboard and grading applications.",
+      tags: ["Java", "Competitive programming", "Leadership"],
     },
     {
       role: "Trumpet Section Leader",
       org: "DCHS Marching Band",
-      place: "", // TODO: same as above
+      place: "Denver City, TX",
       dates: "Aug 2022 – May 2026",
-      summary: "Led the trumpet section for 2 years and mentored younger players. Earned 2 All-Region and 2 State Solo & Ensemble qualifications, plus a state qualification with the band.",
-      tags: ["Leadership", "Mentoring", "1,000+ hours"],
+      summary: "Served as trumpet section leader and first chair while qualifying twice for State Solo & Ensemble.",
+      tags: ["Leadership", "Mentoring", "Music"],
     },
     {
       role: "Cook",
@@ -80,41 +88,39 @@ window.PORTFOLIO = {
       when: "DCHS Robotics",
       stack: ["Java", "Odometry", "Bezier curves"],
       summary: "A motion-planning and path-following system that uses pose estimation, Bezier-curve trajectories, and closed-loop feedback to drive a robot along predefined paths.",
-      result: "Tracks position with 3 odometry pods and corrects error in real time", // TODO: add a measured result if you have one (e.g. accuracy in inches)
-      url: "", // TODO: GitHub repo or demo video
+      result: "Uses three odometry pods for pose estimation and real-time trajectory correction.",
+      url: "",
     },
     {
-      name: "Competition Robot",
-      when: "DCHS Robotics",
-      stack: ["Java", "Onshape", "Tinkercad"],
-      summary: "Designed, programmed, tested, and iterated on robots for competitive events across four seasons as team captain.",
-      result: "4-time state qualifier", // TODO: name the specific robot/season if you want
-      url: "", // TODO: photos or CAD renders
+      name: "Synchronous Buck Converter",
+      when: "UT Austin ECE 402 Lab",
+      stack: ["PCB Assembly", "Soldering", "Oscilloscope", "LTspice"],
+      summary: "Assembled and soldered a DC-DC buck converter with a MOSFET gate driver, LC output filter, and op-amp current-sensing circuit.",
+      result: "Measured switching waveforms at 50 and 100 kHz and calculated output current across several duty cycles and input voltages.",
+      url: "",
     },
     {
-      name: "Scoreboard & Grading Programs",
-      when: "DCHS CS Team",
-      stack: ["Java", "Eclipse"],
-      summary: "Java programs that automate scoring and grading, written and debugged for programming challenges and competition prep.",
-      result: "Led the team to qualify for regionals 3 times and state once",
-      url: "", // TODO: GitHub, if you still have the code
+      name: "LC-3 Keyboard Interrupts",
+      when: "UT Austin ECE 406 · In Progress",
+      stack: ["LC-3 Assembly", "Interrupts", "Memory-mapped I/O"],
+      summary: "Collaborating with a teammate to build an interrupt service routine that filters keystrokes through memory-mapped I/O and integrates with an LC-3 codon detection routine.",
+      result: "In progress",
+      url: "",
     },
   ],
  
   /* ---------- SKILLS ---------- */
   skills: [
-    { group: "Languages", items: ["Java"] },
-    { group: "Tools", items: ["Eclipse", "Android Studio", "Onshape", "Tinkercad"] },
-    { group: "Concepts", items: ["Pose estimation", "Path planning", "Feedback control", "CAD design"] },
-    { group: "Leadership", items: ["Team leadership", "Project management", "Mentoring"] },
+    { group: "Languages", items: ["Java", "Python", "LC-3 Assembly"] },
+    { group: "Design Tools", items: ["Onshape", "Tinkercad", "LTspice", "KiCad"] },
+    { group: "Electronics", items: ["PCB assembly", "Soldering", "Oscilloscope measurements"] },
+    { group: "Robotics", items: ["Odometry", "Pose estimation", "Closed-loop path following"] },
   ],
  
   /* ---------- AWARDS ---------- */
   awards: [
     "4-Time State Qualifier, Robotics",
     "1-Time State & 3-Time Regionals Qualifier, Computer Science",
-    "2-Time All-Region Band",
-    "State Qualifier, Marching Band",
     "2-Time State Solo & Ensemble Qualifier",
   ],
 };
